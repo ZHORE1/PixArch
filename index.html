@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>PixArch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="game-container"></div>
+
+    <div id="hud" class="hidden">
+      <span class="coin-icon"></span>
+      <span id="coin-count">0 / 0</span>
+    </div>
+
+    <div id="menu" class="overlay">
+      <div class="panel">
+        <h1>PixArch</h1>
+        <p class="sub">Lompati jurang, hindari duri, kumpulkan koin, dan capai benderanya!</p>
+        <button id="btn-play" class="btn">Play</button>
+        <div class="controls-help">
+          <p><b>Laptop</b>: A / &larr; = kiri &middot; D / &rarr; = kanan &middot; Spasi / &uarr; = lompat</p>
+          <p><b>HP</b>: tombol kiri, kanan, dan lompat di layar</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="gameover" class="overlay hidden">
+      <div class="panel">
+        <h2 class="bad">Game Over</h2>
+        <p class="result">Koin: <span id="go-coins">0</span></p>
+        <button id="btn-restart" class="btn">Restart</button>
+      </div>
+    </div>
+
+    <div id="victory" class="overlay hidden">
+      <div class="panel">
+        <h2 class="good">Level Complete!</h2>
+        <p class="result">Koin: <span id="vic-coins">0</span></p>
+        <button id="btn-again" class="btn">Play Again</button>
+      </div>
+    </div>
+
+    <div id="touch-controls" class="hidden">
+      <div class="touch-group">
+        <button id="btn-left" class="tbtn" aria-label="Kiri">&#9664;</button>
+        <button id="btn-right" class="tbtn" aria-label="Kanan">&#9654;</button>
+      </div>
+      <button id="btn-jump" class="tbtn jump" aria-label="Lompat">&#9650;</button>
+    </div>
+
+    <div id="load-error" class="overlay hidden"><div class="panel"></div></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
